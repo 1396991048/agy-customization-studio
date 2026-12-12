@@ -1,0 +1,20 @@
+{
+  "command": "node",
+  "args": [
+    "server.mjs"
+  ],
+  "display_name": "AGY 技能与插件管家",
+  "description": "可视化侧边栏管理面板：浏览、搜索、新建、编辑与删除本地及工作区 Skills、Rules、MCP 服务器，并总览所有已安装插件。",
+  "has_web_ui": true,
+  "restart_policy": "always",
+  "ui_config": {
+    "display_name": "AGY 技能与插件管家",
+    "views": [
+      {
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "path": "/",
+        "title": "技能与插件管家"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "agy-customization-studio",
+  "displayName": "AGY 技能与插件管家",
+  "version": "1.0.0",
+  "description": "可视化侧边栏管理中心：集中浏览、搜索、新建、编辑与删除本机及工作区 Skills、Rules、MCP Servers，并总览所有已安装插件。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/agy-customization-studio 打开技能与插件可视化管理面板",
+    "/agy-customization-studio 帮我创建一个新的自定义 Skill",
+    "/agy-customization-studio 检查当前已加载的插件、规则与 MCP 配置"
+  ]
+}
