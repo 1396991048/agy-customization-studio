@@ -2,6 +2,16 @@
 
 一个专为 **Google Antigravity (AGY)** 打造的可视化侧边栏扩展插件，提供开箱即用的本地与工作区 **Skills、Plugins、Rules、MCP Servers** 管理面板，并内置 **GitHub 市场**，支持从 GitHub 发现、预览并一键安装热门 Skills 与插件。
 
+## 功能截图
+
+| 总览与工作区管理 | GitHub 市场（10 分类 + 精选/热榜） |
+| :---: | :---: |
+| ![总览面板](docs/screenshots/01_overview.png) | ![GitHub 市场](docs/screenshots/02_github_market.png) |
+
+| GitHub 仓库解析与 SKILL.md 预览安装 | Skills 管理与筛选 | 插件组件总览 |
+| :---: | :---: | :---: |
+| ![仓库解析弹窗](docs/screenshots/03_repo_inspector.png) | ![Skills 管理](docs/screenshots/04_skills_manager.png) | ![插件总览](docs/screenshots/05_plugins_overview.png) |
+
 ## 核心功能
 
 - **总览（Overview）**
